@@ -1,18 +1,30 @@
 <svg width="320" height="80" viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="50%" stop-color="#818cf8" />
-      <stop offset="100%" stop-color="#c084fc" />
+     <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="50%" stop-color="#991b1b" />
+      <stop offset="100%" stop-color="#450a0a" />
     </linearGradient>
   </defs>
 
    <g transform="translate(10, 10) scale(0.6)">
-    <polygon points="50,8 90,30 90,70 50,92 10,70 10,30" stroke="url(#grad1)" stroke-width="7" fill="none" stroke-linejoin="round" />
-    <path d="M38 36L24 50L38 64M62 36L76 50L62 64M54 32L46 68" stroke="#64748b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Kerudung Luar -->
+    <path d="M50 10C26 24 18 52 16 84L32 76L50 88L68 76L84 84C82 52 74 24 50 10Z" fill="url(#grad1)" />
+    <!-- Wajah Gelap di Dalam Kerudung -->
+    <path d="M50 26C36 36 32 54 32 70C42 76 58 76 68 70C68 54 64 36 50 26Z" fill="#0f172a" />
+    <!-- Mata Menyala Tajam -->
+    <polygon points="37,50 46,53 39,55" fill="#f8fafc" />
+    <polygon points="63,50 54,53 61,55" fill="#f8fafc" />
   </g>
-
-  <text x="80" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#64748b">
-    LEAR<tspan fill="url(#grad1)">NED</tspan>
+  
+   <text x="80" y="51"
+        font-family="'Palatino Linotype', 'Book Antiqua', Palatino, serif"
+        font-size="32"
+        font-weight="900"
+        letter-spacing="5"
+        fill="none"
+        stroke="url(#grad1)"
+        stroke-width="1.5">
+    LEARNED
   </text>
 </svg>
