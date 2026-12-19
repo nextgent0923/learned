@@ -7,14 +7,12 @@
     </linearGradient>
   </defs>
 
-  <!-- Ikon -->
   <g transform="translate(10, 10) scale(0.6)">
     <rect x="15" y="15" width="70" height="70" rx="20" stroke="url(#grad1)" stroke-width="8" />
     <circle cx="50" cy="50" r="14" fill="url(#grad1)" />
     <path d="M50 15V30M50 70V85M15 50H30M70 50H85" stroke="#64748b" stroke-width="6" stroke-linecap="round" />
   </g>
 
-  <!-- Teks Brand -->
   <text x="80" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" fill="#64748b">
     NEXA<tspan fill="url(#grad1)">LAB</tspan>
   </text>
